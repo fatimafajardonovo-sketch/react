@@ -9,7 +9,7 @@ export const workers: Worker[] = [
         skills: ['SEO técnico', 'Google Analytics', 'Keyword Research', 'Trabajo en equipo'],
         description: 'Estudió marketing en la US. Especializado en posicionamiento web y optimización de contenidos.',
         projects: [3, 5],
-        avaiable: true,
+        available: true,
     },
     {
         id: 2,
@@ -19,7 +19,7 @@ export const workers: Worker[] = [
         skills: ['Social Media', 'Copywriting', 'Branding', 'Publicidad digital'],
         description: 'Graduada en comunicación audiovisual. Especialista en estrategias de marketing digital y redes sociales.',
         projects: [1, 2],
-        avaiable: true,
+        available: true,
     },
     {
         id: 3,
@@ -29,7 +29,7 @@ export const workers: Worker[] = [
         skills: ['React', 'TypeScript', 'Node.js', 'Git', 'Tailwind CSS'],
         description: 'Desarrollador frontend con experiencia en aplicaciones web modernas y diseño de interfaces.',
         projects: [2, 4, 6],
-        avaiable: true,
+        available: true,
     },
     {
         id: 4,
@@ -39,7 +39,7 @@ export const workers: Worker[] = [
         skills: ['Python', 'Machine Learning', 'ChatGPT', 'Prompt Engineering'],
         description: 'Especialista en inteligencia artificial y automatización de procesos mediante modelos de lenguaje.',
         projects: [4, 5],
-        avaiable: true,
+        available: true,
     },
     {
         id: 5,
@@ -49,7 +49,7 @@ export const workers: Worker[] = [
         skills: ['JavaScript', 'Vue.js', 'CSS', 'HTML', 'SQL'],
         description: 'Desarrollador web full stack interesado en crear soluciones digitales escalables y eficientes.',
         projects: [1, 6],
-        avaiable: true,
+        available: true,
     },
     {
         id: 6,
@@ -59,7 +59,7 @@ export const workers: Worker[] = [
         skills: ['SEO On Page', 'SEO Off Page', 'Semrush', 'Google Search Console'],
         description: 'Consultora SEO especializada en auditorías web, análisis de competencia y estrategias de posicionamiento.',
         projects: [3, 6],
-        avaiable: true,
+        available: true,
     },
     {
         id: 7,
@@ -69,7 +69,7 @@ export const workers: Worker[] = [
         skills: ['Google Ads', 'Meta Ads', 'Email Marketing', 'Analytics'],
         description: 'Profesional de marketing digital especializado en campañas publicitarias y estrategias de conversión.',
         projects: [1, 5],
-        avaiable: true,
+        available: true,
     },
     {
         id: 8,
@@ -79,6 +79,6 @@ export const workers: Worker[] = [
         skills: ['Python', 'LangChain', 'Automatización', 'LLMs'],
         description: 'Especialista en integración de inteligencia artificial, desarrollo de asistentes y automatización de tareas.',
         projects: [2, 4],
-        avaiable: true,
+        available: true,
     }
 ]

@@ -8,12 +8,13 @@ interface HeaderProps {
 // Recibimos los props mediante desestructuración y construimos el header
 function Header ({title, totalWorkers}: HeaderProps) {
   return (
-
-    <header className="bg-slate-900 text-white py-6 px-4">
-        <div className="max-w-4xl mx-auto flex justify-between items-center">
-            <h1 className="text-2xl font-bold">{title}</h1>
-            <span>{totalWorkers}</span>
-        </div>
+    <header className="w-full max-w-5xl rounded-2xl bg-slate-900 px-6 py-5 text-white shadow-lg">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="text-xl font-bold">{title}</p>
+        <span className="rounded-full bg-white/10 px-3 py-1 text-sm font-medium">
+          {totalWorkers} {totalWorkers === 1 ? "profesional" : "profesionales"}
+        </span>
+      </div>
     </header>
   );
 }

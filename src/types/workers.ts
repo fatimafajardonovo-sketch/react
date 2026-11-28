@@ -11,6 +11,6 @@ export interface Worker {
     skills: string[];
     description: string;
     projects: number[];
-    avaiable: boolean;
+    available: boolean;
 }
 
