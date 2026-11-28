@@ -1,17 +1,34 @@
-import './App.css'
-import Primera from "./components/Primera";
+import './App.css';
 import Alumno from "./components/Alumno";
+import Primera from "./components/Primera";
 
 function App() {
-
   return (
-    <>
-    <Primera name="Primera clase de React" age= {24} />
-    <Alumno  name ="Fátima" lastName="Fajardo" aboutMe = "Trabajadora" job = "SEO"  ageOfExperience ={3} />
+    <main className="min-h-screen bg-gray-100 flex flex-col items-center justify-center gap-6 p-6">
 
-                         
-    </>
+      <h1 className="text-3xl font-bold text-gray-800">
+        Mis primeros componentes React
+      </h1>
+
+      <div className="w-full max-w-md">
+        <Primera
+          name="Carlos"
+          age={25}
+        />
+      </div>
+
+      <div className="w-full max-w-md">
+        <Alumno
+          name="Juan"
+          lastName="García"
+          aboutMe="desarrollador frontend"
+          job="una empresa tecnológica"
+          ageOfExperience={5}
+        />
+      </div>
+
+    </main>
   );
 }
 
-export default App
+export default App;
