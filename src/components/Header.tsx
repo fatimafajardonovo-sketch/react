@@ -16,4 +16,4 @@ function Header ({title, totalWorkers}: HeaderProps) {
   );
 }
 
-export default Header ;
+export default Header;
