@@ -26,6 +26,15 @@ function App() {
           ageOfExperience={5}
         />
       </div>
+            <div className="w-full max-w-md">
+        <Alumno
+          name="María"
+          lastName="Rodriguez"
+          aboutMe="estudiante"
+          job="camarera"
+          ageOfExperience={3}
+        />
+      </div>
 
     </main>
   );
