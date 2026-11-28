@@ -6,10 +6,11 @@ export interface Worker {
     //id; identificador numerico, entre otras cosas es el key que usamos cuando hagamos el map
     id: number;
     name: string;
-    rol: Role;
+    role: Role;
     email: string;
     skills: string[];
     description: string;
     projects: number[];
+    avaiable: boolean;
 }
 
