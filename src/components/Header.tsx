@@ -1,9 +1,11 @@
+// Contrato de los props: el titulo y el total de trabajadores
 interface HeaderProps {
-    title: string,
-    totalWorkers: number
+    title: string;
+    totalWorkers: number;
 
 }
 
+// Recibimos los props mediante desestructuración y construimos el header
 function Header ({title, totalWorkers}: HeaderProps) {
   return (
 
