@@ -1,3 +1,4 @@
+// Unión de literales: solo se admiten estos 3 valores
 export type StudentStatus = 'Active' | 'Inactive' | 'Graduated';
 
 export interface Student {
